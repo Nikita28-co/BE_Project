@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Dataset Used
 
 ### FER-2013 (Facial Expression Recognition Dataset)
@@ -23,3 +24,6 @@ FER2013/
 ```
 Note: The FER-2013 dataset does not contain personality labels.
 It is used to learn facial emotional patterns, which are subsequently mapped to Big Five personality traits using psychologically motivated correlations.
+=======
+# BE_Project
+>>>>>>> 896c8e583c6fdf7fc8a18abb7c04743e4ffa54fd
